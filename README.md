@@ -55,16 +55,20 @@ git clone https://github.com/TU-USUARIO/stark-1-inverse-kinematics.git
 cd stark-1-inverse-kinematics
 3. Ejecutar el programa
 python desafio1.py
+
 💻 Ejemplo de uso
 Ingrese la longitud del brazo 1: 10
 Ingrese la longitud del brazo 2: 8
 Ingrese la coordenada x del punto objetivo: 12
 Ingrese la coordenada y del punto objetivo: 4
+Configuración = codo arriba
 
 Resultado:
 
-Ángulo q1: -18.24 grados
-Ángulo q2: 82.12 grados
+Ángulo q1: 57.65°
+Ángulo q2: -91.43°
+
+
 📁 Estructura del proyecto
 📦 stark-1-inverse-kinematics
  ┣ 📜 desafio1.py
