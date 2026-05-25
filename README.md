@@ -54,7 +54,7 @@ git clone https://github.com/TU-USUARIO/stark-1-inverse-kinematics.git
 2. Entrar al directorio
 cd stark-1-inverse-kinematics
 3. Ejecutar el programa
-python desafio1.py
+python3 desafio1.py
 
 💻 Ejemplo de uso
 Ingrese la longitud del brazo 1: 10
