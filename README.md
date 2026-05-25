@@ -58,7 +58,7 @@ El sistema bloquea movimientos peligrosos cuando:
 
 3. Ejecutar el programa
    ```bash
-   python desafio1.py
+   python3 desafio1.py
    ```
 
 ## 💻 Ejemplo de uso
